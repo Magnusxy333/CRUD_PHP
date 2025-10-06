@@ -1,0 +1,39 @@
+body{
+  background-color: lightblue
+}
+
+hr {
+  border: 1px solid black;
+  margin: 20px 0;
+}
+
+fieldset {
+  border: 2px solid black;
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+input{
+  border: 2px solid black;
+  border-radius: 10px
+}
+
+select{
+  border: 2px solid black;
+  border-radius: 10px
+}
+
+a{
+  font-weight: 900;
+}
+
+.cadastro_button {
+  cursor: pointer; 
+
+  padding-top: 5px;
+  padding-bottom: 5px;
+  padding-left: 15px;
+  padding-right: 15px;
+
+  font-weight: 900;
+}
